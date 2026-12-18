@@ -119,7 +119,7 @@ export default function HomePage() {
           description="Numbers speak louder than words when it comes to quality collision repair and certified paint craftsmanship."
           items={[
             {
-              value: 15000,
+              value: 500,
               suffix: "+",
               label: "Cars repaired"
             },

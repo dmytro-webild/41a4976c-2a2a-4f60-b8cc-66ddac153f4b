@@ -42,8 +42,21 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterNotchReveal
           brand="Unique Touch Auto Boby"
-          note="Expert collision repair, factory-perfect paint matching, and certified auto body restoration."
+          note="Expert collision repair, factory-perfect paint matching, and certified auto body restoration located at 7035 Foothill Blvd, Tujunga, CA 91402."
           columns={[
+            {
+              title: "Location",
+              links: [
+                {
+                  text: "7035 Foothill Blvd",
+                  href: "https://maps.google.com/?q=7035+Foothill+Blvd+Tujunga+CA+91402"
+                },
+                {
+                  text: "Tujunga, CA 91402",
+                  href: "https://maps.google.com/?q=7035+Foothill+Blvd+Tujunga+CA+91402"
+                }
+              ]
+            },
             {
               title: "Services",
               links: [

@@ -19,6 +19,7 @@ type ContactDarkFormCardTerminalProps = {
   label?: string;
   title: string;
   description?: string;
+  address?: string;
   itemsTitle?: string;
   items?: string[];
   note?: string;
@@ -65,6 +66,7 @@ const ContactDarkFormCardTerminal = ({
   label,
   title,
   description,
+  address,
   itemsTitle,
   items = [],
   note,
@@ -91,7 +93,7 @@ const ContactDarkFormCardTerminal = ({
   });
   const text = { ...defaultLabels, ...labels };
   const hint = { ...defaultHints, ...placeholders };
-  const hasSide = items.length > 0 || !!note || logos.length > 0;
+  const hasSide = items.length > 0 || !!note || logos.length > 0 || !!address;
 
   return (
     <section ref={sectionRef} aria-label={ariaLabel ?? title} className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}>
@@ -113,6 +115,20 @@ const ContactDarkFormCardTerminal = ({
               transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
               className="flex min-w-0 flex-col gap-[clamp(1.75rem,4vw,3rem)] lg:pt-[1.75rem]"
             >
+              {address && (
+                <div className="flex flex-col gap-2 rounded-[calc(var(--radius-card)*0.7)] border border-border bg-card/60 p-[clamp(1.25rem,2.5vw,1.75rem)] backdrop-blur-sm">
+                  <p className="font-mono text-[length:var(--text-label)] font-semibold uppercase leading-[1.3] tracking-[var(--label-tracking)] text-accent">Shop Location</p>
+                  <p className="text-[length:var(--text-body-lg)] font-medium leading-[1.4] text-foreground [overflow-wrap:anywhere]">{address}</p>
+                  <a
+                    href={`https://maps.google.com/?q=${encodeURIComponent(address)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1 inline-flex items-center gap-1 text-[length:var(--text-small)] font-semibold text-accent hover:underline"
+                  >
+                    Get Directions &rarr;
+                  </a>
+                </div>
+              )}
               {items.length > 0 && (
                 <div className="flex flex-col gap-[1rem]">
                   {itemsTitle && (

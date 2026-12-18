@@ -17,7 +17,7 @@ export default function HomePage() {
       />
 
       <LoaderNotchSplit
-        brand="Unique Touch Ayto Boby"
+        brand="Unique Touch Auto Boby"
       />
 
       <div id="home" data-webild-section="HeroParticleTruck" data-webild-section-id="HeroParticleTruck-1" data-section="home" data-scene>
@@ -115,7 +115,7 @@ export default function HomePage() {
       <div id="work" data-webild-section="GalleryParticleYard" data-webild-section-id="GalleryParticleYard-1" data-section="work">
         <GalleryParticleYard
           label="Proven track record"
-          title="Why Choose Unique Touch Ayto Boby?"
+          title="Why Choose Unique Touch Auto Boby?"
           description="Numbers speak louder than words when it comes to quality collision repair and certified paint craftsmanship."
           items={[
             {

@@ -7,7 +7,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="lime" data-card="filled" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarGlassPlate
-          brand="Unique Touch Ayto Boby"
+          brand="Unique Touch Auto Boby"
           navItems={[
             {
               name: "Services",
@@ -41,7 +41,7 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterNotchReveal
-          brand="Unique Touch Ayto Boby"
+          brand="Unique Touch Auto Boby"
           note="Expert collision repair, factory-perfect paint matching, and certified auto body restoration."
           columns={[
             {
@@ -93,7 +93,7 @@ export default function Layout() {
               href: "#"
             }
           ]}
-          copyright="© 2026 Unique Touch Ayto Boby. All rights reserved."
+          copyright="© 2026 Unique Touch Auto Boby. All rights reserved."
           legal="Privacy Policy, Terms of Service"
         />
       </footer>

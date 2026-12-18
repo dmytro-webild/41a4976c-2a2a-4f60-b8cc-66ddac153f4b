@@ -31,8 +31,8 @@ export default function Layout() {
             href: "#contact"
           }}
           secondaryButton={{
-            text: "Visit Our Shop",
-            href: "#contact"
+            text: "(424) 777-3000",
+            href: "tel:4247773000"
           }}
         />
       </header>
@@ -42,10 +42,10 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterNotchReveal
           brand="Unique Touch Auto Boby"
-          note="Expert collision repair, factory-perfect paint matching, and certified auto body restoration located at 7035 Foothill Blvd, Tujunga, CA 91402."
+          note="Expert collision repair, factory-perfect paint matching, and certified auto body restoration located at 7035 Foothill Blvd, Tujunga, CA 91402. Call (424) 777-3000."
           columns={[
             {
-              title: "Location",
+              title: "Location & Phone",
               links: [
                 {
                   text: "7035 Foothill Blvd",
@@ -54,6 +54,10 @@ export default function Layout() {
                 {
                   text: "Tujunga, CA 91402",
                   href: "https://maps.google.com/?q=7035+Foothill+Blvd+Tujunga+CA+91402"
+                },
+                {
+                  text: "(424) 777-3000",
+                  href: "tel:4247773000"
                 }
               ]
             },

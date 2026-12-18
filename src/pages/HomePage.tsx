@@ -189,7 +189,8 @@ export default function HomePage() {
         <ContactDarkFormCardTerminal
           label="Get Started"
           title="Request a Free Repair Estimate"
-          description="Ready to get your car back on the road? Contact us today."
+          description="Ready to get your car back on the road? Visit our shop at 7035 Foothill Blvd, Tujunga, CA 91402 or send us a message for a free estimate."
+          address="7035 Foothill Blvd, Tujunga, CA 91402"
           itemsTitle="What happens next"
           items={[
             "We review your details within 24 hours",

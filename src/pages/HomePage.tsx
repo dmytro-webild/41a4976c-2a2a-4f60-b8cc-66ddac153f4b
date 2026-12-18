@@ -30,8 +30,8 @@ export default function HomePage() {
             href: "#contact"
           }}
           secondaryButton={{
-            text: "Our Services",
-            href: "#platform"
+            text: "Call (424) 777-3000",
+            href: "tel:4247773000"
           }}
           introDelay={2.1}
         />
@@ -159,10 +159,10 @@ export default function HomePage() {
           title="Frequently Asked Questions"
           description="Get clear answers about our repair services and processes."
           contactLabel="Still Have Questions?"
-          contactTitle="Speak directly with our body shop collision estimators."
+          contactTitle="Speak directly with our body shop collision estimators at (424) 777-3000."
           contactButton={{
-            text: "Contact Us",
-            href: "#contact"
+            text: "Call (424) 777-3000",
+            href: "tel:4247773000"
           }}
           items={[
             {
@@ -189,8 +189,9 @@ export default function HomePage() {
         <ContactDarkFormCardTerminal
           label="Get Started"
           title="Request a Free Repair Estimate"
-          description="Ready to get your car back on the road? Visit our shop at 7035 Foothill Blvd, Tujunga, CA 91402 or send us a message for a free estimate."
+          description="Ready to get your car back on the road? Visit our shop at 7035 Foothill Blvd, Tujunga, CA 91402 or call us at (424) 777-3000 for a free estimate."
           address="7035 Foothill Blvd, Tujunga, CA 91402"
+          phone="(424) 777-3000"
           itemsTitle="What happens next"
           items={[
             "We review your details within 24 hours",
@@ -216,7 +217,7 @@ export default function HomePage() {
           placeholders={{
             name: "Jane Doe",
             role: "2022 Honda Civic",
-            phone: "+00 000 000 000",
+            phone: "(424) 777-3000",
             email: "hello@example.com",
             company: "Insurance provider name",
             topic: "Select service type"
